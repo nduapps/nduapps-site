@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ndu Apps – simple, offline-first apps for everyday life</title>
+<meta name="description" content="Ndu Apps makes simple, free, offline-first apps for everyday life. Meet CashFolio: a cashbook for money in and out, loans, savings goals and shared books.">
+<meta name="theme-color" content="#00995a">
+<link rel="canonical" href="https://nduapps.com/">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ndu Apps">
+<meta property="og:title" content="Ndu Apps – simple, offline-first apps for everyday life">
+<meta property="og:description" content="Free, ad-free apps that work without data. Meet CashFolio, the cashbook for your money in and out.">
+<meta property="og:url" content="https://nduapps.com/">
+<meta property="og:image" content="https://nduapps.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","name":"Ndu Apps","url":"https://nduapps.com/","logo":"https://nduapps.com/img/cashfolio-icon.png","email":"handyapps.mid26@gmail.com"},
+ {"@type":"SoftwareApplication","name":"CashFolio","applicationCategory":"FinanceApplication","operatingSystem":"Android, iOS, Web","url":"https://cashfolio.nduapps.com/get.html","offers":{"@type":"Offer","price":"0","priceCurrency":"NGN"},"publisher":{"@type":"Organization","name":"Ndu Apps"}}
+]}
+</script>
+<style>
+:root{color-scheme:light dark;--g:#00995a;--gd:#007a47;--ink:#0b1510;--mute:#56625c;--bg:#ffffff;--soft:#eefaf4;--line:#dfe8e3;--card:#ffffff}
+@media (prefers-color-scheme:dark){:root{--ink:#e9f3ed;--mute:#9fb3a8;--bg:#07130d;--soft:#0e2219;--line:#1f3a2c;--card:#0b1b13}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
+.brand i{width:34px;height:34px;border-radius:10px;background:var(--g);display:grid;place-items:center;color:#fff;font-style:normal;font-weight:800}
+nav a{text-decoration:none;color:var(--mute);margin-inline-start:18px;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{background:linear-gradient(160deg,#00a862,#00804b 60%,#005c36);color:#fff;border-radius:28px;padding:56px 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;overflow:hidden}
+.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.08;margin:0 0 16px;letter-spacing:-.5px}
+.hero p{font-size:19px;opacity:.93;margin:0 0 26px;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;border-radius:14px;padding:13px 20px;border:2px solid #fff;min-height:52px}
+.btn small{font-size:12px;letter-spacing:1.5px;opacity:.8;font-weight:600}
+.btn.two{flex-direction:column;align-items:flex-start;justify-content:center;gap:0;line-height:1.25;padding:10px 20px}
+.btn.solid{background:#fff;color:var(--gd)}
+.btn.line{color:#fff}
+.btn.green{background:var(--g);border-color:var(--g);color:#fff}
+.btn.ghost{border-color:var(--line);color:var(--ink)}
+.phones{position:relative;height:430px}
+.phones img{position:absolute;width:210px;border-radius:26px;border:8px solid #0b1a12;box-shadow:0 26px 60px rgba(0,0,0,.35);background:#0b1a12}
+.phones img:nth-child(1){left:6%;top:30px;transform:rotate(-6deg)}
+.phones img:nth-child(2){left:36%;top:0;z-index:2}
+.phones img:nth-child(3){left:64%;top:30px;transform:rotate(6deg)}
+section{padding:64px 0 10px}
+h2{font-size:clamp(26px,3.4vw,36px);margin:0 0 10px;letter-spacing:-.3px}
+.lead{color:var(--mute);margin:0 0 28px;max-width:42em}
+.app{display:grid;grid-template-columns:auto 1fr;gap:22px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
+.app img.ic{width:96px;height:96px;border-radius:22px}
+.app h3{margin:0 0 4px;font-size:26px}
+.app .tag{color:var(--g);font-weight:700;margin:0 0 12px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:18px 0 22px;padding:0;list-style:none}
+.feat li{background:var(--soft);border-radius:14px;padding:14px 16px;font-size:15.5px}
+.feat b{display:block;margin-bottom:2px;font-size:16px}
+.soon{margin-top:18px;border:2px dashed var(--line);border-radius:24px;padding:24px;text-align:center;color:var(--mute)}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.val{border:1px solid var(--line);border-radius:20px;padding:22px;background:var(--card)}
+.val .e{font-size:28px}
+.val h3{margin:8px 0 6px;font-size:19px}
+.val p{margin:0;color:var(--mute);font-size:15.5px}
+.contact{background:var(--soft);border-radius:24px;padding:34px;text-align:center}
+footer{padding:40px 0 50px;color:var(--mute);font-size:14px;text-align:center}
+footer a{margin:0 8px}
+@media (max-width:820px){
+ .hero .btns .btn{flex:1 1 100%}
+ .hero{grid-template-columns:1fr;padding:40px 24px}
+ .phones{height:360px}
+ .phones img{width:170px}
+ nav a.hide{display:none}
+ .app{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <a class="brand" href="./"><i>N</i>Ndu Apps</a>
+ <nav><a href="#apps">Apps</a><a class="hide" href="#why">Why Ndu Apps</a><a href="#contact">Contact</a></nav>
+</header>
+
+<div class="hero">
+ <div>
+  <h1>Simple apps for everyday life.</h1>
+  <p>Ndu Apps makes free, ad-free apps that work even without data. Our first app, CashFolio, keeps your money records in one place.</p>
+  <div class="btns">
+   <a class="btn solid two" data-play="hero" href="https://cashfolio.nduapps.com/get.html"><small>ANDROID</small><span>Coming soon to Google Play</span></a>
+   <a class="btn line two" href="https://cashfolio.nduapps.com/get.html"><small>IPHONE &amp; COMPUTER</small>Open CashFolio</a>
+  </div>
+ </div>
+ <div class="phones" aria-hidden="true">
+  <img src="img/alert.webp" alt="" loading="lazy" width="210" height="373">
+  <img src="img/home.webp" alt="" width="210" height="373">
+  <img src="img/loans.webp" alt="" loading="lazy" width="210" height="373">
+ </div>
+</div>
+
+<section id="apps">
+ <h2>Our apps</h2>
+ <p class="lead">Each Ndu Apps app does one job well, keeps your data on your phone unless you choose to sync, and never shows ads.</p>
+ <div class="app">
+  <img class="ic" src="img/cashfolio-icon.png" alt="CashFolio icon" width="96" height="96">
+  <div>
+   <h3>CashFolio</h3>
+   <p class="tag">Cashbook &amp; expenses</p>
+   <p>A simple cashbook for money in and money out, for yourself, your home, your shop or your group.</p>
+   <ul class="feat">
+    <li><b>📩 Paste a bank alert</b>Amount, date and category fill in for you.</li>
+    <li><b>🤝 Who owes whom</b>Track loans and send a polite reminder.</li>
+    <li><b>🎯 Savings goals</b>School fees, rent or a car, with progress you can see.</li>
+    <li><b>👥 Shared books</b>Keep records with your team, shop or group.</li>
+    <li><b>📄 PDF statements</b>Send a neat statement on WhatsApp in seconds.</li>
+    <li><b>🚗 Car records</b>Fuel, repairs and reminders for car papers.</li>
+   </ul>
+   <div class="btns">
+    <a class="btn green" data-play="card" href="https://cashfolio.nduapps.com/get.html"><span>Android: coming soon to Google Play</span></a>
+    <a class="btn ghost" href="https://cashfolio.nduapps.com/get.html">iPhone &amp; computer</a>
+   </div>
+  </div>
+ </div>
+ <div class="soon">More Ndu Apps are on the way. Follow <b>@nduapps</b> to hear first.</div>
+</section>
+
+<section id="why">
+ <h2>Why Ndu Apps</h2>
+ <p class="lead">Built in Nigeria for real, everyday use.</p>
+ <div class="vals">
+  <div class="val"><div class="e">📶</div><h3>Works offline</h3><p>No data? No problem. Your apps keep working and sync when you're back online.</p></div>
+  <div class="val"><div class="e">🚫</div><h3>No ads</h3><p>Nothing gets in the way of what you came to do.</p></div>
+  <div class="val"><div class="e">🔒</div><h3>Your data stays yours</h3><p>Records stay on your phone unless you choose to sign in and sync.</p></div>
+  <div class="val"><div class="e">💬</div><h3>We listen</h3><p>Many features came straight from users' suggestions.</p></div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="contact">
+  <h2>Get in touch</h2>
+  <p class="lead" style="margin:0 auto 20px">Questions, ideas or feedback? We read every message.</p>
+  <a class="btn green" href="mailto:handyapps.mid26@gmail.com">✉️ handyapps.mid26@gmail.com</a>
+ </div>
+</section>
+
+<footer>
+ <div>© <span id="yr">2026</span> Ndu Apps</div>
+ <div style="margin-top:8px"><a href="https://cashfolio.nduapps.com/privacy.html">Privacy</a>·<a href="https://cashfolio.nduapps.com/terms.html">Terms</a>·<a href="https://cashfolio.nduapps.com/delete-account.html">Delete account</a></div>
+</footer>
+</div>
+<script>
+// ON LAUNCH DAY: change false to true on the next line, then save. The Android buttons will open Google Play.
+var PLAY_LIVE = false;
+document.getElementById('yr').textContent = new Date().getFullYear();
+if (PLAY_LIVE) document.querySelectorAll('[data-play]').forEach(function (a) {
+  a.href = 'https://play.google.com/store/apps/details?id=com.nduapps.cashfolio';
+  a.querySelector('span').textContent = a.dataset.play === 'hero' ? '▶ Get it on Google Play' : '▶ Google Play';
+});
+</script>
+</body>
+</html>
