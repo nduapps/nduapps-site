@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ndu Apps – simple, offline-first apps for everyday life</title>
-<meta name="description" content="Ndu Apps makes simple, free, offline-first apps for everyday life. Meet CashFolio: a cashbook for money in and out, loans, savings goals and shared books.">
+<meta name="description" content="Ndu Apps makes simple, free, offline-first apps for everyday life. CashFolio is a cashbook for money in and out. RenewWise reminds you before renewals are due.">
 <meta name="theme-color" content="#00995a">
 <link rel="canonical" href="https://nduapps.com/">
 <link rel="icon" href="favicon.png" type="image/png">
@@ -12,14 +12,15 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ndu Apps">
 <meta property="og:title" content="Ndu Apps – simple, offline-first apps for everyday life">
-<meta property="og:description" content="Free, ad-free apps that work without data. Meet CashFolio, the cashbook for your money in and out.">
+<meta property="og:description" content="Free, ad-free apps that work without data. Meet CashFolio, the cashbook, and RenewWise, the renewal reminder.">
 <meta property="og:url" content="https://nduapps.com/">
 <meta property="og:image" content="https://nduapps.com/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Organization","name":"Ndu Apps","url":"https://nduapps.com/","logo":"https://nduapps.com/img/cashfolio-icon.png","email":"handyapps.mid26@gmail.com"},
- {"@type":"SoftwareApplication","name":"CashFolio","applicationCategory":"FinanceApplication","operatingSystem":"Android, iOS, Web","url":"https://cashfolio.nduapps.com/get.html","offers":{"@type":"Offer","price":"0","priceCurrency":"NGN"},"publisher":{"@type":"Organization","name":"Ndu Apps"}}
+ {"@type":"SoftwareApplication","name":"CashFolio","applicationCategory":"FinanceApplication","operatingSystem":"Android, iOS, Web","url":"https://cashfolio.nduapps.com/get.html","offers":{"@type":"Offer","price":"0","priceCurrency":"NGN"},"publisher":{"@type":"Organization","name":"Ndu Apps"}},
+ {"@type":"SoftwareApplication","name":"RenewWise","applicationCategory":"UtilitiesApplication","operatingSystem":"Android, iOS, Web","url":"https://renewwise.nduapps.com/get.html","offers":{"@type":"Offer","price":"0","priceCurrency":"NGN"},"publisher":{"@type":"Organization","name":"Ndu Apps"}}
 ]}
 </script>
 <style>
@@ -56,6 +57,7 @@ h2{font-size:clamp(26px,3.4vw,36px);margin:0 0 10px;letter-spacing:-.3px}
 .lead{color:var(--mute);margin:0 0 28px;max-width:42em}
 .app{display:grid;grid-template-columns:auto 1fr;gap:22px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
 .app img.ic{width:96px;height:96px;border-radius:22px}
+.app+.app{margin-top:18px}
 .app h3{margin:0 0 4px;font-size:26px}
 .app .tag{color:var(--g);font-weight:700;margin:0 0 12px}
 .feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:18px 0 22px;padding:0;list-style:none}
@@ -105,7 +107,7 @@ footer a{margin:0 8px}
 
 <section id="apps">
  <h2>Our apps</h2>
- <p class="lead">Each Ndu Apps app does one job well, keeps your data on your phone unless you choose to sync, and never shows ads.</p>
+ <p class="lead">Each Ndu Apps app does one job well, works offline and never shows ads.</p>
  <div class="app">
   <img class="ic" src="img/cashfolio-icon.png" alt="CashFolio icon" width="96" height="96">
   <div>
@@ -126,6 +128,23 @@ footer a{margin:0 8px}
    </div>
   </div>
  </div>
+ <div class="app">
+  <img class="ic" src="img/renewwise-icon.png" alt="RenewWise icon" width="96" height="96">
+  <div>
+   <h3>RenewWise</h3>
+   <p class="tag">Renewal &amp; subscription reminders</p>
+   <p>One list for everything that expires or renews, with reminders before it is due.</p>
+   <ul class="feat">
+    <li><b>🔔 Reminders in time</b>Choose the days, such as 30, 7 and 1 before.</li>
+    <li><b>📄 Papers and licences</b>Vehicle papers, passports, visas and insurance.</li>
+    <li><b>💳 Subscriptions</b>See what the next 12 months will cost you.</li>
+    <li><b>🎯 Plans and goals</b>A trip or event, with a target date and checklist.</li>
+   </ul>
+   <div class="btns">
+    <a class="btn green" href="https://renewwise.nduapps.com/get.html">Get RenewWise</a>
+   </div>
+  </div>
+ </div>
  <div class="soon">More Ndu Apps are on the way. Follow <b>@nduapps</b> to hear first.</div>
 </section>
 
@@ -135,7 +154,7 @@ footer a{margin:0 8px}
  <div class="vals">
   <div class="val"><div class="e">📶</div><h3>Works offline</h3><p>No data? No problem. Your apps keep working and sync when you're back online.</p></div>
   <div class="val"><div class="e">🚫</div><h3>No ads</h3><p>Nothing gets in the way of what you came to do.</p></div>
-  <div class="val"><div class="e">🔒</div><h3>Your data stays yours</h3><p>Records stay on your phone unless you choose to sign in and sync.</p></div>
+  <div class="val"><div class="e">🔒</div><h3>Your data stays yours</h3><p>We never sell your data. CashFolio keeps records on your phone unless you choose to sync; RenewWise keeps them in your own signed-in account.</p></div>
   <div class="val"><div class="e">💬</div><h3>We listen</h3><p>Many features came straight from users' suggestions.</p></div>
  </div>
 </section>
@@ -150,7 +169,8 @@ footer a{margin:0 8px}
 
 <footer>
  <div>© <span id="yr">2026</span> Ndu Apps</div>
- <div style="margin-top:8px"><a href="https://cashfolio.nduapps.com/privacy.html">Privacy</a>·<a href="https://cashfolio.nduapps.com/terms.html">Terms</a>·<a href="https://cashfolio.nduapps.com/delete-account.html">Delete account</a></div>
+ <div style="margin-top:8px">CashFolio: <a href="https://cashfolio.nduapps.com/privacy.html">Privacy</a>·<a href="https://cashfolio.nduapps.com/terms.html">Terms</a>·<a href="https://cashfolio.nduapps.com/delete-account.html">Delete account</a></div>
+ <div style="margin-top:8px">RenewWise: <a href="https://renewwise.nduapps.com/privacy.html">Privacy</a>·<a href="https://renewwise.nduapps.com/delete-account.html">Delete account</a></div>
 </footer>
 </div>
 <script>
